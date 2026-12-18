@@ -8,7 +8,7 @@
     android:layout_height="wrap_content"
     android:focusable="true"
     android:clickable="true"
-        android:background="?android:attr/selectableItemBackground"
+        android:background="@drawable/tv_channel_row_focus"
         android:onClick="@{(view) -> callback.onClick(view, position)}"
         android:onLongClick="@{(view) -> callback.onLongClick(view, position)}">
 
